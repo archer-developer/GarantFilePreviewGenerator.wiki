@@ -1,4 +1,4 @@
-1. Now the bundle specified commit based version for React/Http library.
+Unfortunately now the bundle specified commit based version for React/Http library.
 
 See details here: `https://github.com/reactphp/http/issues/61`
 
